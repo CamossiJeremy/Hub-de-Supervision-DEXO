@@ -1,0 +1,505 @@
+/* ===========================
+   RESET
+=========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   THEME DEXO
+=========================== */
+
+:root {
+  --yellow: #ffcc00;
+  --yellow-hover: #f2c000;
+
+  --blue: #003a70;
+  --blue-light: #0055a4;
+
+  --bg-primary: #f4f6f8;
+  --bg-sidebar: #003a70;
+
+  --bg-card: #ffffff;
+
+  --text-primary: #1f2937;
+  --text-secondary: #64748b;
+
+  --border: #dbe2ea;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  --radius: 14px;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* ===========================
+   LAYOUT
+=========================== */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar {
+  width: 280px;
+  background: var(--bg-sidebar);
+  color: white;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.sidebar h4 {
+  margin-bottom: 15px;
+}
+
+.sidebar hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.menu-btn {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+
+  background: var(--yellow);
+  color: var(--blue);
+
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-btn:hover {
+  background: var(--yellow-hover);
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.content {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: white;
+  border-radius: var(--radius);
+
+  border-left: 6px solid var(--yellow);
+
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  box-shadow: var(--shadow);
+}
+
+.header h2 {
+  color: var(--blue);
+}
+
+.header-subtitle {
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* ===========================
+   USER CARD
+=========================== */
+
+.user-card {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  background: #f8fafc;
+
+  padding: 10px 15px;
+
+  border-radius: 10px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+
+  background: var(--yellow);
+  color: var(--blue);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-weight: bold;
+}
+
+.user-name {
+  font-weight: bold;
+}
+
+.user-role {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.date-card {
+  background: #f8fafc;
+
+  color: var(--blue);
+
+  padding: 12px 16px;
+
+  border-radius: 10px;
+
+  font-weight: 500;
+}
+
+/* ===========================
+   BANNER
+=========================== */
+
+.executive-banner {
+  background: #fff8d6;
+
+  border-left: 5px solid var(--yellow);
+
+  color: var(--blue);
+
+  padding: 15px;
+
+  margin-bottom: 25px;
+
+  border-radius: 10px;
+
+  font-weight: 600;
+}
+
+/* ===========================
+   KPI
+=========================== */
+
+.kpi-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.kpi-card {
+  background: white;
+
+  border-radius: var(--radius);
+
+  border-left: 6px solid var(--yellow);
+
+  padding: 20px;
+
+  box-shadow: var(--shadow);
+}
+
+.kpi-card h4 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.kpi-card h2 {
+  color: var(--blue);
+  font-size: 32px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card {
+  background: white;
+
+  border-radius: var(--radius);
+
+  padding: 20px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow);
+}
+
+.card h3,
+.card h4 {
+  margin-bottom: 10px;
+}
+
+.card small {
+  color: var(--text-secondary);
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+input {
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 12px;
+
+  border: 1px solid var(--border);
+
+  border-radius: 10px;
+
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--yellow);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.action-btn {
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: var(--yellow);
+
+  color: var(--blue);
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  margin-right: 8px;
+  margin-top: 8px;
+
+  transition: 0.2s;
+}
+
+.action-btn:hover {
+  background: var(--yellow-hover);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: white;
+}
+
+.btn-danger:hover {
+  opacity: 0.9;
+}
+
+/* ===========================
+   CATALOGUE
+=========================== */
+
+.catalog-container {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 20px;
+}
+
+.dashboard-list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===========================
+   VIEWER
+=========================== */
+
+.viewer {
+  background: white;
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow);
+
+  overflow: hidden;
+}
+
+.viewer-header {
+  background: var(--blue);
+
+  color: white;
+
+  padding: 15px;
+
+  font-weight: 600;
+}
+
+.viewer-content {
+  padding: 20px;
+}
+
+/* ===========================
+   STATUS
+=========================== */
+
+.status {
+  margin-bottom: 10px;
+
+  font-weight: 500;
+}
+
+.online {
+  color: var(--success);
+}
+
+.warning {
+  color: var(--warning);
+}
+
+.offline {
+  color: var(--danger);
+}
+
+/* ===========================
+   ADMINISTRATION
+=========================== */
+
+.admin-list {
+  margin-top: 20px;
+}
+
+.admin-item {
+  background: white;
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius);
+
+  padding: 15px;
+
+  margin-bottom: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: var(--shadow);
+}
+
+/* ===========================
+   RESPONSIVE TABLET
+=========================== */
+
+@media (max-width: 1024px) {
+  .catalog-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===========================
+   RESPONSIVE MOBILE
+=========================== */
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .header-right {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .user-card,
+  .date-card {
+    width: 100%;
+  }
+
+  .admin-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .content {
+    padding: 15px;
+  }
+}
+
+/* ===========================
+   PETIT MOBILE
+=========================== */
+
+@media (max-width: 480px) {
+  .action-btn {
+    width: 100%;
+  }
+
+  .kpi-card h2 {
+    font-size: 24px;
+  }
+}
